@@ -625,11 +625,11 @@ a:hover { color: var(--red-dark); }
 .btn-red:hover { background: var(--red-dark); color: var(--white); }
 
 /* --------------------------------------------------------------------------
-   Spring season promo — the club flyer rebuilt as a native section.
+   Season promo — the club flyer rebuilt as a native section.
    Cream flyer paper, brush-stroke corners, tricolor display word, black
    brush band and script accents echo the printed flyer one-for-one.
    -------------------------------------------------------------------------- */
-.spring {
+.promo {
   position: relative;
   background: var(--paper);
   overflow: hidden;
@@ -637,8 +637,8 @@ a:hover { color: var(--red-dark); }
 }
 
 /* Brush-stroke corners, as on the printed flyer */
-.spring::before,
-.spring::after {
+.promo::before,
+.promo::after {
   content: "";
   position: absolute;
   z-index: 0;
@@ -648,14 +648,14 @@ a:hover { color: var(--red-dark); }
   background-repeat: no-repeat;
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cg stroke-linecap='round'%3E%3Cpath d='M-50 130L190 -110' stroke='%23EB2427' stroke-width='64'/%3E%3Cpath d='M-40 200L230 -70' stroke='%23ECB84A' stroke-width='30'/%3E%3Cpath d='M-30 255L260 -35' stroke='%231B1519' stroke-width='9'/%3E%3C/g%3E%3C/svg%3E");
 }
-.spring::before { top: -45px; left: -45px; }
-.spring::after { bottom: -45px; right: -45px; transform: rotate(180deg); }
+.promo::before { top: -45px; left: -45px; }
+.promo::after { bottom: -45px; right: -45px; transform: rotate(180deg); }
 
-.spring .doodle { position: absolute; z-index: 1; pointer-events: none; }
+.promo .doodle { position: absolute; z-index: 1; pointer-events: none; }
 .doodle-star-gold { top: 4.5rem; right: 7%; transform: rotate(-12deg); }
 .doodle-star-red { bottom: 3.5rem; left: 4%; transform: rotate(14deg); }
 
-.spring-grid {
+.promo-grid {
   position: relative;
   z-index: 1;
   display: grid;
@@ -664,7 +664,7 @@ a:hover { color: var(--red-dark); }
   align-items: center;
 }
 
-.spring-kicker {
+.promo-kicker {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 1.4rem;
@@ -675,20 +675,32 @@ a:hover { color: var(--red-dark); }
   margin: 0;
 }
 
-.spring-word { margin: 0 0 1.1rem; transform: rotate(-2deg); }
+.promo-word { margin: 0 0 1.1rem; transform: rotate(-2deg); }
 
-.spring-word span[aria-hidden] {
+.promo-word span[aria-hidden] {
   display: block;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(4rem, 10vw, 6.75rem);
-  line-height: 0.9;
+  font-size: clamp(2.9rem, 7.4vw, 5rem);
+  line-height: 0.92;
   letter-spacing: 0.02em;
 }
 
-.spring-word .c1 { color: var(--red); }
-.spring-word .c2 { color: var(--gold); }
-.spring-word .c3 { color: var(--text); }
+/* The year as a big figure, boxed like a score on the club board */
+.promo-word span.promo-year[aria-hidden] {
+  display: inline-block;
+  margin-top: 0.35rem;
+  padding: 0.1em 0.42em 0.16em;
+  background: var(--black);
+  color: var(--gold);
+  border-radius: 4px 16px 5px 14px / 12px 5px 14px 6px;
+  transform: rotate(1.5deg);
+  letter-spacing: 0.06em;
+}
+
+.promo-word .c1 { color: var(--red); }
+.promo-word .c2 { color: var(--gold); }
+.promo-word .c3 { color: var(--text); }
 
 .visually-hidden {
   position: absolute;
@@ -702,7 +714,7 @@ a:hover { color: var(--red-dark); }
 }
 
 /* Black brush band — uneven radii keep the painted feel */
-.spring-band {
+.promo-band {
   display: inline-block;
   background: var(--black);
   color: var(--white);
@@ -715,9 +727,9 @@ a:hover { color: var(--red-dark); }
   margin: 0 0 1rem;
 }
 
-.spring-band strong { color: var(--gold); }
+.promo-band strong { color: var(--gold); }
 
-.spring-script {
+.promo-script {
   font-family: "Caveat", "Comic Sans MS", cursive;
   font-weight: 700;
   font-size: clamp(2.1rem, 4.5vw, 2.7rem);
@@ -727,17 +739,19 @@ a:hover { color: var(--red-dark); }
   margin: 0 0 1.25rem;
 }
 
-.spring-body { max-width: 30rem; margin: 0 0 1.5rem; }
-.spring-body strong { color: var(--red-ink); }
+.promo-body { max-width: 30rem; margin: 0 0 1.5rem; }
+.promo-body strong { color: var(--red-ink); }
 
-.spring-when {
+/* The two facts that decide whether a family signs up: when, and where */
+.promo-facts {
+  list-style: none;
   display: flex;
-  align-items: center;
-  gap: 0.9rem;
+  flex-wrap: wrap;
+  gap: 1rem 2.2rem;
   border-top: 4px dotted var(--red);
-  padding-top: 1.4rem;
+  padding: 1.4rem 0 0;
   margin: 0 0 1.75rem;
-  max-width: 30rem;
+  max-width: 32rem;
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1.35rem;
@@ -746,26 +760,32 @@ a:hover { color: var(--red-dark); }
   letter-spacing: 0.04em;
 }
 
-.spring-when svg { flex: none; }
-.spring-when strong { color: var(--red-ink); }
+.promo-facts li {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
 
-.spring .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+.promo-facts svg { flex: none; }
+.promo-facts strong { color: var(--red-ink); }
+
+.promo .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
 
 .btn-paper { border-color: var(--text); color: var(--text); }
 .btn-paper:hover { background: var(--paper-btn-hover-bg); color: var(--paper-btn-hover-text); }
 
-.spring-welcome {
+.promo-welcome {
   margin: 1.9rem 0 0;
   font-size: clamp(1.7rem, 3.5vw, 2.1rem);
   color: var(--text);
-  max-width: 27rem;
+  max-width: 33rem;
 }
 
-.spring-welcome .hearts { color: var(--red); }
+.promo-welcome .hearts { color: var(--red); }
 
 /* Fade the crop's edges into the paper so the artwork sits printed-on,
    not pasted-on */
-.spring-art img {
+.promo-art img {
   width: 100%;
   height: auto;
   -webkit-mask-image:
@@ -779,12 +799,13 @@ a:hover { color: var(--red-dark); }
 }
 
 @media (max-width: 50rem) {
-  .spring { padding: 3.5rem 0; }
+  .promo { padding: 3.5rem 0; }
   /* The top corner brush collides with the kicker once the column narrows */
-  .spring::before { display: none; }
-  .spring-grid { grid-template-columns: 1fr; gap: 2rem; }
-  .spring .doodle { display: none; }
-  .spring-art { max-width: 26rem; margin-inline: auto; }
+  .promo::before { display: none; }
+  .promo-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .promo .doodle { display: none; }
+  .promo-art { max-width: 26rem; margin-inline: auto; }
+  .promo-facts { gap: 1rem 1.4rem; font-size: 1.2rem; }
 }
 
 /* --------------------------------------------------------------------------
