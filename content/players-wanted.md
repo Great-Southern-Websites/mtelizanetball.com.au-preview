@@ -11,11 +11,11 @@ Mt Eliza Netball Club is inviting new players to join us. From NetSetGO to Open,
 
 Information coming soon
 
-## Spring season
+## Winter season
 
-A short, 10-week season from October to mid-December, with games on Saturdays at Jubilee Park. It suits beginners or anyone wanting to give netball a go.
+The 2027 winter season runs from April to August, with games on Saturdays at Jubilee Park. It suits beginners or anyone wanting to give netball a go.
 
-[Register for Spring 2026](https://registration.netballconnect.com/userRegistration?organisationId=799dc8d1-75f6-465b-98e5-0dffe8ced073&competitionId=afa1cda0-bfde-40cf-9f12-b7c144693684)
+[Register for Winter 2027](https://registration.netballconnect.com/userRegistration?organisationId=799dc8d1-75f6-465b-98e5-0dffe8ced073&competitionId=fb103674-a4e7-4e9b-93aa-2279524cb741)
 
 ## Ask about a spot
 
