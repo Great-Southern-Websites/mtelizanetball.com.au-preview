@@ -146,6 +146,7 @@
   --ink: #241E21;
   --gold: #ECB84A;
   --gold-soft: #F7D488;
+  --sand: #E7DCC6;
   --chalk: #FAF6F0;
   --white: #FFFFFF;
   --line: #E8E0D5;
@@ -626,12 +627,14 @@ a:hover { color: var(--red-dark); }
 
 /* --------------------------------------------------------------------------
    Season call-up — the registration announcement, built as the club's own
-   match-day board rather than a printed flyer. A full gold field (the one
-   place gold covers a whole band), the year as an oversized black figure,
-   and the season facts on a black board carrying the diagonal stripe of the
-   club dress along its top edge.
+   match-day board rather than a printed flyer. A full sand field (the one
+   place a flat colour covers a whole band), the year as an oversized black
+   figure, and the season facts on a black board carrying the diagonal stripe
+   of the club dress along its top edge. The sand is the club gold taken down
+   to a quiet, low-glare tone, so gold still reads as an accent inside the
+   band rather than filling the screen.
 
-   The gold field does not swap with the theme, so everything inside it is
+   The sand field does not swap with the theme, so everything inside it is
    set in the brand colours. The two tokens that do swap are pinned to their
    light values here, which keeps the red button readable in both themes.
    -------------------------------------------------------------------------- */
@@ -639,7 +642,7 @@ a:hover { color: var(--red-dark); }
   --red-ink: #D81F22;
   --red-dark: #A81417;
   position: relative;
-  background: var(--gold);
+  background: var(--sand);
   color: var(--black);
   padding: 4.75rem 0 5.25rem;
 }
@@ -709,7 +712,7 @@ a:hover { color: var(--red-dark); }
 
 .callup .actions { display: flex; flex-wrap: wrap; gap: 0.85rem; }
 
-/* Secondary button for the gold field: black outline, black fill on hover */
+/* Secondary button for the sand field: black outline, black fill on hover */
 .btn-ink { border-color: var(--black); color: var(--black); }
 .btn-ink:hover { background: var(--black); color: var(--gold-soft); }
 
